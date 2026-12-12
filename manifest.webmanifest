@@ -1,1 +1,25 @@
-{"id":"./","name":"KeyFlow Performance Studio","short_name":"KeyFlow","description":"A private typing performance trainer","start_url":"./","scope":"./","display":"standalone","background_color":"#181917","theme_color":"#181917","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "id": "./",
+  "name": "KeyFlow",
+  "short_name": "KeyFlow",
+  "description": "A private typing performance trainer",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1a1a19",
+  "theme_color": "#1a1a19",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
