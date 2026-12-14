@@ -10,3 +10,9 @@ const cases = [
 ];
 for(const [args,expected] of cases) assert.deepEqual(metrics(...args),expected);
 console.log(`${cases.length} metric tests passed`);
+const arcade=require('./arcade-core');
+assert.deepEqual(arcade.streaks('abXde','abcde'),{current:2,best:2});
+assert.equal(arcade.ghostDistance(60,30),150);
+const a=arcade.dailySeed('2026-12-14'),b=arcade.dailySeed('2026-12-14');
+assert.deepEqual(Array.from({length:20},a),Array.from({length:20},b));
+console.log('3 arcade helper tests passed');
