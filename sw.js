@@ -1,4 +1,4 @@
-const CACHE = 'keyflow-app-v6';
+const CACHE = 'keyflow-app-v7';
 const SHELL = ['./','./index.html','./style.css','./metrics.js','./app.js','./arcade-core.js','./desktop.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/keyflow-logo.svg','./icons/keyflow-icon.svg','./icons/keyboard-mark.svg'];
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('keyflow-app-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));

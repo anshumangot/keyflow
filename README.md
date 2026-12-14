@@ -79,5 +79,5 @@ Six replayable challenges, code and precision practice, XP and ranks, and four a
 ## Version 4
 Transparent keyboard header mark, revised amber/slate themes, 15 missions, eight practice modes, 120-second rounds and a local top-ten leaderboard filtered by mode and duration. Scores are personal records on this browser, not online multiplayer. Existing history is retained under the same storage key (up to 100 sessions). Clearing history also clears ranks and mission progress.
 
-## Arcade update (5.0)
+## Game modes
 Four arcade selections: free play, configurable simulated ghost race, UTC daily seeded passage, and 50-character combo challenge. Two new practice modes (capital letters and technology vocabulary) and five additional missions bring the mission count to 20. Combo counts consecutive correct insertion keystrokes; backspace does not earn points. Ghost is a simulated constant pace, not another player. Daily passage is deterministic for the same UTC date and version. Scores remain local; no shared leaderboard or account service is included.

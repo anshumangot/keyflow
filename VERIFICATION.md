@@ -6,3 +6,5 @@
 - Leaderboard is local only; no server, accounts or cross-device synchronization.
 
 5.0: node test.js passed six metric and three arcade helper tests; JS syntax checked. Browser interactions and live deployment not verified.
+
+Visual refresh: JavaScript tests and syntax checks passed. Browser rendering not tested.
